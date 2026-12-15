@@ -1,6 +1,6 @@
 # dsh-balance-corner
 
-DeepSeek Harness（DSH）的右下角余额/单价小胶囊。
+DeepSeek Harness（DSH）的右下角余额/单价小胶囊。在中文界面的插件页显示为「余额角标」，英文界面为「Balance corner」。
 
 ## 功能
 

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "余额角标",
+    "description": "在窗口右下角显示 DeepSeek 账户余额；单击展开实时 token 单价与高峰提醒，可拖动。"
+  }
+}

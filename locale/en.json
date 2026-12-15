@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Balance corner",
+    "description": "Shows the DeepSeek account balance in the corner; click to expand live token prices, with peak-hour warnings and a draggable pill."
+  }
+}
