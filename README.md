@@ -33,7 +33,7 @@ DeepSeek Harness（DSH）的右下角余额/单价小胶囊。在中文界面的
 在 DSH 的「插件 / Plugins」页点「添加插件 / Add plugin」，然后任选一种：
 
 1. **不需要 Git 的方式**：在 GitHub 仓库页点 `Code` → `Download ZIP`，解压后选择包含 `package.json` 的文件夹作为本地目录安装
-2. 电脑上装有 Git 时，可以直接粘贴本仓库地址：`https://github.com/<你的用户名>/dsh-balance-corner`
+2. 电脑上装有 Git 时，可以直接粘贴本仓库地址：`https://github.com/Ailankes/dsh-balance-corner`
 3. 或把本目录复制到其他电脑，选择本地目录安装
 
 插件只依赖 DSH 自带的客户端插槽（`@deepseek-ai/dsh-client-ui-layout`、`@deepseek-ai/dsh-client-ui-model-selection`），不需要额外 npm 依赖。
