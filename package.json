@@ -1,0 +1,26 @@
+{
+  "name": "dsh-balance-corner",
+  "version": "1.4.3",
+  "private": true,
+  "description": "Corner balance pill for DeepSeek Harness: shows only the account balance when collapsed, expands on click into live token-price details, and warns during peak-price hours. Draggable.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-model-selection"
+      ],
+      "platform": "web"
+    }
+  },
+  "license": "MIT"
+}

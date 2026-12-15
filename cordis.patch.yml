@@ -1,0 +1,4 @@
+# Corner balance pill: inserts its client entry into the web plugin roster.
+- insert:
+    - id: ui-balance-corner
+      name: dsh-balance-corner
